@@ -68,4 +68,4 @@ Os LLMs modernos dependem da arquitetura **Transformer**. Diferente das RNAs e L
 -   **Inteligência Artificial (Gemini Pro/Flash)**
 
 ---
-Realizado por [Seu Nome/Victor] para o desafio de projeto na DIO.
+Realizado por [João Victor] para o desafio de projeto na DIO.
